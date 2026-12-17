@@ -16,6 +16,6 @@ RUN apt-get update \
 # Copy project
 COPY . /app
 
-EXPOSE 8000
+EXPOSE 6767
 
 CMD ["python", "run_server.py"]
