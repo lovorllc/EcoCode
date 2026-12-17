@@ -7,7 +7,7 @@ services:
       dockerfile: Dockerfile
     container_name: ecocode_app
     ports:
-      - "8000:6767"
+      - "9000:9000"
     volumes:
       - ./:/app
     environment:
